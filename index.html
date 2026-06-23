@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Милый пёс — центр услуг для собак в Калуге · груминг, дрессировка, выставки</title>
+  <meta name="description" content="Центр услуг для собак «Милый пёс» в Калуге: дрессировка, груминг собак и кошек, подготовка к выставкам, фитнес и реабилитация, передержка, зоотакси. Опыт. Забота. Результат." />
+  <meta name="theme-color" content="#244F39" />
+
+  <meta property="og:title" content="Милый пёс — центр услуг для собак в Калуге" />
+  <meta property="og:description" content="Дрессировка и забота о собаках в Калуге. Опыт. Забота. Результат." />
+  <meta property="og:image" content="assets/header.png" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+</head>
+<body>
+
+  <!-- ===== АНИМИРОВАННЫЙ ФОН ===== -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__wash bg__wash--1"></div>
+    <div class="bg__wash bg__wash--2"></div>
+    <div class="bg__wash bg__wash--3"></div>
+    <canvas id="bg-canvas"></canvas>
+  </div>
+
+  <!-- ===== ШАПКА ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="brand" aria-label="Милый пёс — на главную">
+        <img src="assets/logo.png" alt="Милый пёс" class="brand__logo" width="120" height="89" />
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#about" class="nav__link">О центре</a>
+        <a href="#services" class="nav__link">Услуги</a>
+        <a href="#prices" class="nav__link">Цены</a>
+        <a href="#portfolio" class="nav__link">Портфолио</a>
+        <a href="#reviews" class="nav__link">Отзывы</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+
+      <a href="#contacts" class="btn btn--primary header__cta">Записаться</a>
+
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="eyebrow reveal"><i class="dot"></i> Центр услуг для собак · Калуга</span>
+          <h1 class="hero__title reveal">
+            Дрессировка и забота
+            <span class="hero__title-line">о собаках <span class="ink-accent">с душой</span></span>
+          </h1>
+          <p class="hero__lead reveal">
+            Не хватает времени заниматься с питомцем? Доверьте его специалистам
+            «Милого пса». Обучим, приведём в порядок и подготовим к выставкам —
+            бережно, профессионально и с любовью.
+          </p>
+          <div class="hero__actions reveal">
+            <a href="#contacts" class="btn btn--primary btn--lg">Записаться</a>
+            <a href="#services" class="btn btn--outline btn--lg">Наши услуги</a>
+          </div>
+          <div class="hero__motto reveal">
+            <span class="script">Опыт. Забота. Результат.</span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="halo">
+            <span class="halo__ring halo__ring--1"></span>
+            <span class="halo__ring halo__ring--2"></span>
+            <span class="halo__ring halo__ring--3"></span>
+            <img src="assets/logo.png" alt="Логотип Милый пёс" class="halo__logo" />
+
+            <!-- плавающие чипы услуг -->
+            <span class="chip chip--a">
+              <svg viewBox="0 0 24 24" class="ic"><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="6.5" cy="17.5" r="2.5"/><path d="M8.7 7.9 20 17.5"/><path d="M8.7 16.1 20 6.5"/><circle cx="12.3" cy="12" r=".7" fill="currentColor" stroke="none"/></svg>
+              Груминг
+            </span>
+            <span class="chip chip--b">
+              <svg viewBox="0 0 24 24" class="ic"><path d="M9.6 13.2 7.6 21l4.4-2.2L16.4 21l-2-7.8"/><circle cx="12" cy="9" r="5.2"/><circle cx="12" cy="9" r="1.9"/></svg>
+              Выставки
+            </span>
+            <span class="chip chip--c">
+              <svg viewBox="0 0 24 24" class="ic"><rect x="2.4" y="9.4" width="3.2" height="5.2" rx="1.2"/><rect x="18.4" y="9.4" width="3.2" height="5.2" rx="1.2"/><path d="M5.6 12h12.8"/><path d="M7.7 10.4v3.2M16.3 10.4v3.2"/></svg>
+              Фитнес
+            </span>
+            <span class="chip chip--d">
+              <svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="10.5" r="6"/><rect x="10.5" y="3.4" width="3" height="2.6" rx=".7"/><path d="M12 16.5v2"/><circle cx="12" cy="20" r="1.5"/></svg>
+              Дрессировка
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- лапки-дорожка -->
+      <svg class="paw-trail" viewBox="0 0 400 60" aria-hidden="true">
+        <g fill="currentColor">
+          <g class="pt" style="--d:0"><ellipse cx="10" cy="40" rx="4" ry="5"/><ellipse cx="18" cy="36" rx="2" ry="2.6"/><ellipse cx="24" cy="38" rx="2" ry="2.6"/><ellipse cx="6" cy="34" rx="2" ry="2.6"/></g>
+          <g class="pt" style="--d:1" transform="translate(70 -12)"><ellipse cx="10" cy="40" rx="4" ry="5"/><ellipse cx="18" cy="36" rx="2" ry="2.6"/><ellipse cx="24" cy="38" rx="2" ry="2.6"/><ellipse cx="6" cy="34" rx="2" ry="2.6"/></g>
+          <g class="pt" style="--d:2" transform="translate(140 6)"><ellipse cx="10" cy="40" rx="4" ry="5"/><ellipse cx="18" cy="36" rx="2" ry="2.6"/><ellipse cx="24" cy="38" rx="2" ry="2.6"/><ellipse cx="6" cy="34" rx="2" ry="2.6"/></g>
+          <g class="pt" style="--d:3" transform="translate(210 -10)"><ellipse cx="10" cy="40" rx="4" ry="5"/><ellipse cx="18" cy="36" rx="2" ry="2.6"/><ellipse cx="24" cy="38" rx="2" ry="2.6"/><ellipse cx="6" cy="34" rx="2" ry="2.6"/></g>
+          <g class="pt" style="--d:4" transform="translate(280 8)"><ellipse cx="10" cy="40" rx="4" ry="5"/><ellipse cx="18" cy="36" rx="2" ry="2.6"/><ellipse cx="24" cy="38" rx="2" ry="2.6"/><ellipse cx="6" cy="34" rx="2" ry="2.6"/></g>
+        </g>
+      </svg>
+    </section>
+
+    <!-- волна -->
+    <div class="wave wave--up"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 40 C 240 90 480 0 720 30 C 960 60 1200 10 1440 40 L1440 80 L0 80 Z"/></svg></div>
+
+    <!-- ===== О ЦЕНТРЕ ===== -->
+    <section class="section section--paper" id="about">
+      <div class="container">
+        <div class="about">
+          <div class="about__media reveal">
+            <div class="about__badge">
+              <img src="assets/logo.png" alt="Милый пёс" />
+            </div>
+          </div>
+
+          <div class="about__text">
+            <p class="section__index reveal"><span class="section__num">01</span>О центре</p>
+            <h2 class="section__title reveal">Маленький центр<br>с большим сердцем</h2>
+            <p class="reveal">
+              «Милый пёс» — центр услуг для собак в Калуге. Мы работаем с собаками
+              и кошками: обучаем, ухаживаем, готовим к выставкам и поддерживаем
+              форму. За плечами — опыт, профильное образование и десятки счастливых хвостов.
+            </p>
+            <p class="reveal">
+              К каждому питомцу и хозяину находим индивидуальный подход. Используем
+              профессиональное оборудование и постоянно развиваемся — чтобы вам было
+              спокойно, а питомцу комфортно.
+            </p>
+            <ul class="feature-list reveal">
+              <li><span class="feature-list__ic"><svg viewBox="0 0 24 24" class="ic"><path d="M12 21s-7-4.5-9.5-9C1 9 2.5 5 6 5c2.2 0 3.4 1.5 4 2.5C10.6 6.5 11.8 5 14 5c3.5 0 5 4 3.5 7-2.5 4.5-5.5 9-5.5 9Z"/></svg></span> Любовь к животным в основе всего</li>
+              <li><span class="feature-list__ic"><svg viewBox="0 0 24 24" class="ic"><path d="M12 4 3 9l9 5 9-5-9-5Z"/><path d="M7 11v4c0 1.5 2.6 3 5 3s5-1.5 5-3v-4"/></svg></span> Профильное образование специалистов</li>
+              <li><span class="feature-list__ic"><svg viewBox="0 0 24 24" class="ic"><path d="M16 11a4 4 0 1 0-8 0"/><circle cx="12" cy="7" r="3"/><path d="M4 20a8 8 0 0 1 16 0"/></svg></span> Индивидуальный подход к каждому</li>
+              <li><span class="feature-list__ic"><svg viewBox="0 0 24 24" class="ic"><path d="m14.5 5.5 4 4M3 21l1-4L16 5l3 3L7 20l-4 1Z"/></svg></span> Профессиональное оборудование</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stats reveal">
+          <div class="stat"><span class="stat__num" data-count="45" data-suffix="+">0</span><span class="stat__label">пород в груминге</span></div>
+          <div class="stat"><span class="stat__num" data-count="8">0</span><span class="stat__label">направлений услуг</span></div>
+          <div class="stat"><span class="stat__num" data-count="3">0</span><span class="stat__label">мастера-специалиста</span></div>
+          <div class="stat"><span class="stat__num">🐶🐱</span><span class="stat__label">собаки и кошки</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== УСЛУГИ ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__index reveal"><span class="section__num">02</span>Услуги</p>
+          <h2 class="section__title reveal">Всё для вашего питомца<br>под одной крышей</h2>
+        </div>
+
+        <div class="bento">
+          <!-- Груминг — крупная плитка -->
+          <article class="svc svc--feature reveal">
+            <span class="svc__tag">Хит</span>
+            <span class="svc__icon">
+              <svg viewBox="0 0 24 24" class="ic"><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="6.5" cy="17.5" r="2.5"/><path d="M8.7 7.9 20 17.5"/><path d="M8.7 16.1 20 6.5"/><circle cx="12.3" cy="12" r=".7" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <h3 class="svc__title">Груминг собак и кошек</h3>
+            <p class="svc__desc">Стрижка, мытьё, вычёсывание, когти, выставочный груминг. Более 45 пород, бережный подход даже к самым непоседам.</p>
+            <div class="svc__foot"><span class="svc__price">от 1700 ₽</span><a href="#prices" class="svc__link">Цены →</a></div>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc__icon"><svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="10.5" r="6"/><rect x="10.5" y="3.4" width="3" height="2.6" rx=".7"/><path d="M12 16.5v2"/><circle cx="12" cy="20" r="1.5"/></svg></span>
+            <h3 class="svc__title">Дрессировка</h3>
+            <p class="svc__desc">Индивидуальные занятия, базовый и продвинутый курсы, выезд к вам.</p>
+            <div class="svc__foot"><span class="svc__price">от 2000 ₽</span><a href="#prices" class="svc__link">Цены →</a></div>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc__icon"><svg viewBox="0 0 24 24" class="ic"><path d="M9.6 13.2 7.6 21l4.4-2.2L16.4 21l-2-7.8"/><circle cx="12" cy="9" r="5.2"/><circle cx="12" cy="9" r="1.9"/></svg></span>
+            <h3 class="svc__title">Подготовка к выставкам</h3>
+            <p class="svc__desc">Хендлинг и показ в ринге. Поможем питомцу блеснуть.</p>
+            <div class="svc__foot"><span class="svc__price">от 1500 ₽</span><a href="#prices" class="svc__link">Цены →</a></div>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc__icon"><svg viewBox="0 0 24 24" class="ic"><rect x="2.4" y="9.4" width="3.2" height="5.2" rx="1.2"/><rect x="18.4" y="9.4" width="3.2" height="5.2" rx="1.2"/><path d="M5.6 12h12.8"/><path d="M7.7 10.4v3.2M16.3 10.4v3.2"/></svg></span>
+            <h3 class="svc__title">Фитнес и реабилитация</h3>
+            <p class="svc__desc">Восстановление формы и здоровья под контролем специалиста.</p>
+            <div class="svc__foot"><span class="svc__price">от 2000 ₽</span><a href="#prices" class="svc__link">Цены →</a></div>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc__icon"><svg viewBox="0 0 24 24" class="ic"><path d="M6 8.4C4.6 7.9 4 6 4.4 4.4 6 4.9 7 6.2 7.3 7.7"/><path d="M18 8.4c1.4-.5 2-2.4 1.6-4-1.6.5-2.6 1.8-2.9 3.3"/><path d="M7 7.6C8.3 6.2 10 5.4 12 5.4s3.7.8 5 2.2c1.1 1.2 1.8 3 1.8 4.8 0 3.4-3 6-6.8 6S5.2 15.8 5.2 12.4c0-1.8.7-3.6 1.8-4.8z"/><circle cx="9.7" cy="11.8" r="1.05" fill="currentColor" stroke="none"/><circle cx="14.3" cy="11.8" r="1.05" fill="currentColor" stroke="none"/><circle cx="12" cy="14" r="1.25" fill="currentColor" stroke="none"/><path d="M12 15.2v1"/><path d="M12 16.2c-.5.6-1.5.6-2 0M12 16.2c.5.6 1.5.6 2 0"/></svg></span>
+            <h3 class="svc__title">Детский сад для щенков</h3>
+            <p class="svc__desc">Социализация и присмотр, пока вы заняты.</p>
+            <div class="svc__foot"><span class="svc__price">по запросу</span><a href="#contacts" class="svc__link">Спросить →</a></div>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc__icon"><svg viewBox="0 0 24 24" class="ic"><path d="M4.5 11 12 5.2 19.5 11"/><path d="M6.4 9.7V18.5h11.2V9.7"/><path d="M12 16.3c-1.7-1-2.7-2-2.7-3.1 0-.85.65-1.4 1.4-1.4.55 0 1 .32 1.3.8.3-.48.75-.8 1.3-.8.75 0 1.4.55 1.4 1.4 0 1.1-1 2.1-2.7 3.1z"/></svg></span>
+            <h3 class="svc__title">Дневная передержка</h3>
+            <p class="svc__desc">Уютный присмотр за питомцем на день.</p>
+            <div class="svc__foot"><span class="svc__price">по запросу</span><a href="#contacts" class="svc__link">Спросить →</a></div>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc__icon"><svg viewBox="0 0 24 24" class="ic"><path d="M3 9.5 12 4.5 21 9.5"/><path d="M3 9.5h18"/><path d="M5.5 9.5v8M9.5 9.5v8M14.5 9.5v8M18.5 9.5v8"/><path d="M3.5 17.5h17"/><path d="M2.8 20h18.4"/></svg></span>
+            <h3 class="svc__title">Аренда зала и грумерской</h3>
+            <p class="svc__desc">Просторный зал и оборудованное место для груминга.</p>
+            <div class="svc__foot"><span class="svc__price">1000 ₽/ч</span><a href="#prices" class="svc__link">Цены →</a></div>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc__icon"><svg viewBox="0 0 24 24" class="ic"><path d="M4 13.2 5.5 9.3A2.2 2.2 0 0 1 7.6 7.9h8.8a2.2 2.2 0 0 1 2.1 1.4l1.5 3.9"/><path d="M3 13.2h18v3.4a1 1 0 0 1-1 1h-1.2"/><path d="M6.2 17.6H4a1 1 0 0 1-1-1v-3.4"/><path d="M9.3 17.6h5.4"/><circle cx="7.5" cy="17.6" r="1.8"/><circle cx="16.5" cy="17.6" r="1.8"/><circle cx="12" cy="11.6" r=".72" fill="currentColor" stroke="none"/><circle cx="10.85" cy="10.8" r=".42" fill="currentColor" stroke="none"/><circle cx="13.15" cy="10.8" r=".42" fill="currentColor" stroke="none"/><circle cx="10.15" cy="11.75" r=".38" fill="currentColor" stroke="none"/><circle cx="13.85" cy="11.75" r=".38" fill="currentColor" stroke="none"/></svg></span>
+            <h3 class="svc__title">Зоотакси</h3>
+            <p class="svc__desc">Привезём и отвезём питомца — комфортно и безопасно.</p>
+            <div class="svc__foot"><span class="svc__price">по запросу</span><a href="#contacts" class="svc__link">Спросить →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЦЕНЫ ===== -->
+    <section class="section section--paper" id="prices">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__index reveal"><span class="section__num">03</span>Цены</p>
+          <h2 class="section__title reveal">Честный прайс<br>без сюрпризов</h2>
+          <p class="section__sub reveal">Стоимость зависит от состояния шерсти, размера и поведения питомца. Цены указаны «от».</p>
+        </div>
+
+        <div class="prices reveal">
+          <div class="prices__tabs" role="tablist" aria-label="Категории цен">
+            <button class="ptab is-active" role="tab" aria-selected="true" data-tab="dog">Груминг собак</button>
+            <button class="ptab" role="tab" aria-selected="false" data-tab="cat">Груминг кошек</button>
+            <button class="ptab" role="tab" aria-selected="false" data-tab="train">Дрессировка</button>
+            <button class="ptab" role="tab" aria-selected="false" data-tab="handling">Хендлинг и фитнес</button>
+            <button class="ptab" role="tab" aria-selected="false" data-tab="rent">Аренда</button>
+          </div>
+
+          <div class="ppanel is-active" data-panel="dog">
+            <div class="ppanel__bar">
+              <p class="ppanel__note">Мастер: <strong>Мария</strong></p>
+              <label class="price-search">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 105.3 14l5.4 5.4 1.4-1.4-5.4-5.4A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/></svg>
+                <input type="search" id="breed-search" placeholder="Найти породу…" aria-label="Поиск породы" />
+              </label>
+            </div>
+            <div class="price-list" id="breed-list"></div>
+            <p class="ppanel__hint" id="breed-empty" hidden>Породы нет в списке — позвоните, рассчитаем индивидуально 🐾</p>
+            <ul class="price-extra">
+              <li><span>Когти</span><b>мал./сред. 400 ₽ · круп. 500 ₽</b></li>
+              <li><span>Вычёс колтунов</span><b>от 400 ₽ (по сложности)</b></li>
+              <li><span>При агрессии</span><b>+ от 1000 ₽ или остановка груминга</b></li>
+            </ul>
+          </div>
+
+          <div class="ppanel" data-panel="cat">
+            <div class="price-list">
+              <div class="price-row"><span class="price-row__name">Вычёс</span><span class="price-row__val">от 2000 ₽</span></div>
+              <div class="price-row"><span class="price-row__name">Вычёс + мытьё</span><span class="price-row__val">от 2500 ₽</span></div>
+              <div class="price-row"><span class="price-row__name">Агрессия</span><span class="price-row__val">+ 1000 ₽ (на усмотрение мастера)</span></div>
+            </div>
+          </div>
+
+          <div class="ppanel" data-panel="train">
+            <p class="ppanel__note">Мастер: <strong>Марина</strong></p>
+            <div class="price-list">
+              <div class="price-row"><span class="price-row__name">Индивидуальное занятие (зал / площадка)</span><span class="price-row__val">2000 ₽</span></div>
+              <div class="price-row"><span class="price-row__name">Выезд к вам</span><span class="price-row__val">от 2000 ₽ (по удалённости)</span></div>
+              <div class="price-row"><span class="price-row__name">Базовый курс · 10 занятий</span><span class="price-row__val">10 000 ₽</span></div>
+              <div class="price-row"><span class="price-row__name">Продвинутый курс · 10 занятий</span><span class="price-row__val">12 000 ₽</span></div>
+            </div>
+          </div>
+
+          <div class="ppanel" data-panel="handling">
+            <p class="ppanel__note">Мастер: <strong>София</strong></p>
+            <div class="price-list">
+              <div class="price-row"><span class="price-row__name">Хендлинг (с собакой или владельцем)</span><span class="price-row__val">1500 ₽/ч</span></div>
+              <div class="price-row"><span class="price-row__name">Фитнес</span><span class="price-row__val">2000 ₽/ч</span></div>
+              <div class="price-row"><span class="price-row__name">Реабилитация</span><span class="price-row__val">от 2000 ₽/ч</span></div>
+              <div class="price-row"><span class="price-row__name">Показ собак на выставках</span><span class="price-row__val">от 1500 ₽ (по рангу)</span></div>
+            </div>
+          </div>
+
+          <div class="ppanel" data-panel="rent">
+            <div class="price-list">
+              <div class="price-row"><span class="price-row__name">Аренда зала</span><span class="price-row__val">1000 ₽/ч</span></div>
+              <div class="price-row"><span class="price-row__name">Аренда грумерской</span><span class="price-row__val">1000 ₽/ч</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="promo reveal" data-placeholder="promo">
+          <span class="promo__icon"><svg viewBox="0 0 24 24" class="ic"><path d="M4 11h16v9H4z"/><path d="M3 7h18v4H3z"/><path d="M12 7v13"/><path d="M12 7S9 3 7 4.5 8 8 12 7Zm0 0s3-4 5-2.5S16 8 12 7Z"/></svg></span>
+          <div class="promo__text">
+            <h3>Действуют акции и спецпредложения</h3>
+            <p>Уточните актуальные скидки при записи — расскажем, что сейчас выгоднее всего.</p>
+          </div>
+          <a href="#contacts" class="btn btn--primary">Узнать про акции</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ПОРТФОЛИО ===== -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__index reveal"><span class="section__num">04</span>Портфолио</p>
+          <h2 class="section__title reveal">Наши работы<br>и счастливые хвосты</h2>
+          <p class="section__sub reveal">Груминг, выставки, дрессировка — моменты из жизни нашего центра.</p>
+        </div>
+
+        <!-- Мозаика портфолио. Чтобы добавить фото: положи p27.jpg и т.д. в assets/portfolio/ и скопируй ещё один .folio__item -->
+        <div class="folio reveal" id="folio-grid">
+          <a class="folio__item" href="assets/portfolio/p01.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p01.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="788" height="1400"></a>
+          <a class="folio__item" href="assets/portfolio/p02.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p02.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="931" height="1400"></a>
+          <a class="folio__item" href="assets/portfolio/p03.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p03.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="788" height="1400"></a>
+          <a class="folio__item" href="assets/portfolio/p04.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p04.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="1050" height="1400"></a>
+          <a class="folio__item" href="assets/portfolio/p05.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p05.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="934" height="1400"></a>
+          <a class="folio__item" href="assets/portfolio/p06.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p06.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="934" height="1400"></a>
+          <a class="folio__item" href="assets/portfolio/p07.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p07.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="1400" height="934"></a>
+          <a class="folio__item" href="assets/portfolio/p08.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p08.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="1400" height="933"></a>
+          <a class="folio__item" href="assets/portfolio/p09.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p09.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="914" height="1280"></a>
+          <a class="folio__item" href="assets/portfolio/p10.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p10.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="1170" height="803"></a>
+          <a class="folio__item" href="assets/portfolio/p11.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p11.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="874" height="1280"></a>
+          <a class="folio__item" href="assets/portfolio/p12.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p12.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="870" height="1280"></a>
+          <a class="folio__item" href="assets/portfolio/p13.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p13.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="840" height="1280"></a>
+          <a class="folio__item" href="assets/portfolio/p14.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p14.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="933" height="1400"></a>
+          <a class="folio__item" href="assets/portfolio/p15.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p15.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="1400" height="933"></a>
+          <a class="folio__item" href="assets/portfolio/p16.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p16.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="1050" height="1400"></a>
+          <a class="folio__item" href="assets/portfolio/p17.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p17.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="828" height="1242"></a>
+          <a class="folio__item" href="assets/portfolio/p18.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p18.jpg" alt="Работа центра «Милый пёс» — дрессировка" loading="lazy" width="600" height="450"></a>
+          <a class="folio__item" href="assets/portfolio/p19.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p19.jpg" alt="Работа центра «Милый пёс» — дрессировка" loading="lazy" width="600" height="450"></a>
+          <a class="folio__item" href="assets/portfolio/p20.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p20.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="1280" height="853"></a>
+          <a class="folio__item" href="assets/portfolio/p21.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p21.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="874" height="874"></a>
+          <a class="folio__item" href="assets/portfolio/p22.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p22.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="1050" height="1400"></a>
+          <a class="folio__item" href="assets/portfolio/p23.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p23.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="1050" height="1400"></a>
+          <a class="folio__item" href="assets/portfolio/p24.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p24.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="1050" height="1400"></a>
+          <a class="folio__item" href="assets/portfolio/p25.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p25.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="960" height="1280"></a>
+          <a class="folio__item" href="assets/portfolio/p26.jpg" target="_blank" rel="noopener"><img src="assets/portfolio/p26.jpg" alt="Работа центра «Милый пёс» — груминг и уход за питомцем" loading="lazy" width="1050" height="1400"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ОТЗЫВЫ ===== -->
+    <section class="section section--paper" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__index reveal"><span class="section__num">05</span>Отзывы</p>
+          <h2 class="section__title reveal">Что говорят хозяева</h2>
+          <p class="section__sub reveal">Реальные отзывы наших клиентов и их питомцев.</p>
+        </div>
+
+        <!-- Отзывы клиентов (5 звёзд). Чтобы добавить ещё — скопируй один <article class="review"> -->
+        <div class="reviews reveal" id="reviews-grid">
+          <article class="review">
+            <div class="review__stars" data-stars="5"></div>
+            <p class="review__text">У нас очень непослушный коржик, когти ему стричь не даёт, ругается, но в руках Марии происходит какое-то чудо — он не боится, улыбается и разрешает делать с ним все процедуры. Так что на груминг только сюда!</p>
+            <div class="review__author"><span class="review__ava">И</span><b>Ирина</b></div>
+          </article>
+          <article class="review">
+            <div class="review__stars" data-stars="5"></div>
+            <p class="review__text">Марина — лучший кинолог 🔥 Только с ней начала понимать собаку и наоборот. Всегда поможет и направит в нужном направлении.</p>
+            <div class="review__author"><span class="review__ava">Н</span><b>Наталия</b></div>
+          </article>
+          <article class="review">
+            <div class="review__stars" data-stars="5"></div>
+            <p class="review__text">Команда замечательных людей, которые живут своим делом и очень любят своих подопечных! Занимаемся с Соней, ходим на выставки и достигаем отличных результатов 🏆. Самое главное — собака всегда идёт сюда с удовольствием и без страха, не важно, на занятие или на груминг. Мой Тео любит и доверяет всем девочкам из этой команды 💕</p>
+            <div class="review__author"><span class="review__ava">М</span><b>Марина</b></div>
+          </article>
+          <article class="review">
+            <div class="review__stars" data-stars="5"></div>
+            <p class="review__text">Замечательный клуб! Были и у груммера Марии, и занимаемся с Соней. Очень приятная атмосфера, весёлый дружный коллектив, который любит хвостиков и своё дело. Однозначно рекомендую!</p>
+            <div class="review__author"><span class="review__ava">Г</span><b>Галина</b></div>
+          </article>
+          <article class="review">
+            <div class="review__stars" data-stars="5"></div>
+            <p class="review__text">Спасибо большое кинологу Марине! Пришли к ней на занятия со щенком и очень довольны. Марина знает, как найти подход к собакам — результат был виден уже после первого занятия! Большое спасибо за вклад в воспитание нашего маленького Пряника!</p>
+            <div class="review__author"><span class="review__ava">Н</span><b>Настенка</b></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== КОНТАКТЫ ===== -->
+    <section class="section section--contacts" id="contacts">
+      <div class="container">
+        <div class="contacts">
+          <div class="contacts__info reveal">
+            <p class="section__index section__index--light"><span class="section__num">06</span>Контакты</p>
+            <h2 class="section__title section__title--light">Запишите питомца<br>в «Милый пёс»</h2>
+            <p class="contacts__lead">Оставьте заявку — перезвоним, подберём удобное время и ответим на все вопросы. Работаем в Калуге.</p>
+            <ul class="contacts__list">
+              <li>
+                <a href="https://yandex.ru/maps/?text=Калуга, улица Тульская, 20" target="_blank" rel="noopener">
+                  <span class="contacts__ic"><svg viewBox="0 0 24 24" class="ic"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+                  <div><b>г. Калуга, ул. Тульская, 20</b><small>посмотреть на карте</small></div>
+                </a>
+              </li>
+              <li>
+                <span class="contacts__ic"><svg viewBox="0 0 24 24" class="ic"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L19 17l-1 4a16 16 0 0 1-13-13Z"/></svg></span>
+                <div class="contacts__phones">
+                  <a href="tel:+79641403443">+7 (964) 140-34-43</a>
+                  <a href="tel:+79208704616">+7 (920) 870-46-16</a>
+                </div>
+              </li>
+              <li>
+                <span class="contacts__ic"><svg viewBox="0 0 24 24" width="24" height="24"><text x="12" y="16.5" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="12" fill="currentColor">VK</text></svg></span>
+                <div class="contacts__socials">
+                  <a href="https://vk.com/cutedog40" target="_blank" rel="noopener">ВКонтакте</a>
+                </div>
+              </li>
+            </ul>
+            <p class="script script--light contacts__motto">Опыт. Забота. Результат.</p>
+          </div>
+
+          <form class="lead-form reveal" id="lead-form" novalidate>
+            <h3 class="lead-form__title">Записаться онлайн</h3>
+            <div class="field">
+              <input type="text" id="lf-name" name="name" placeholder=" " required />
+              <label for="lf-name">Ваше имя</label>
+            </div>
+            <div class="field">
+              <input type="tel" id="lf-phone" name="phone" placeholder=" " required inputmode="tel" />
+              <label for="lf-phone">Телефон</label>
+            </div>
+            <div class="field field--select">
+              <div class="cselect" id="lf-service">
+                <button type="button" class="cselect__trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Услуга">
+                  <span class="cselect__value"></span>
+                  <svg class="cselect__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <ul class="cselect__list" role="listbox" tabindex="-1" aria-label="Услуга">
+                  <li class="cselect__opt" role="option" data-value="Груминг собаки">Груминг собаки</li>
+                  <li class="cselect__opt" role="option" data-value="Груминг кошки">Груминг кошки</li>
+                  <li class="cselect__opt" role="option" data-value="Дрессировка">Дрессировка</li>
+                  <li class="cselect__opt" role="option" data-value="Подготовка к выставкам">Подготовка к выставкам</li>
+                  <li class="cselect__opt" role="option" data-value="Фитнес / реабилитация">Фитнес / реабилитация</li>
+                  <li class="cselect__opt" role="option" data-value="Передержка / детский сад">Передержка / детский сад</li>
+                  <li class="cselect__opt" role="option" data-value="Зоотакси">Зоотакси</li>
+                  <li class="cselect__opt" role="option" data-value="Другое">Другое</li>
+                </ul>
+                <input type="hidden" name="service" value="" />
+              </div>
+              <label>Услуга</label>
+            </div>
+            <div class="field">
+              <textarea id="lf-msg" name="message" placeholder=" " rows="3"></textarea>
+              <label for="lf-msg">Порода, пожелания (необязательно)</label>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg btn--block">Отправить заявку</button>
+            <p class="lead-form__policy">Нажимая кнопку «Отправить заявку», вы соглашаетесь на обработку персональных данных в соответствии с <a href="https://kremlin.ru/acts/bank/24154" target="_blank" rel="noopener">Федеральным законом №&nbsp;152-ФЗ «О персональных данных»</a>.</p>
+            <p class="lead-form__success" id="lf-success" hidden>Спасибо! Заявка принята — мы скоро свяжемся с вами 🐾</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== ФУТЕР ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo.png" alt="Милый пёс" class="footer__logo" />
+        <p>Центр услуг для собак в Калуге.<br>Дрессировка, груминг, выставки и забота.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Подвал">
+        <a href="#about">О центре</a>
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <p class="footer__copy">© <span id="year"></span> «Милый пёс». Сделано с заботой о хвостатых.</p>
+    </div>
+  </footer>
+
+  <a href="#contacts" class="fab" aria-label="Записаться">Записаться</a>
+
+  <!-- Лайтбокс для портфолио -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+    <button class="lightbox__btn lightbox__close" id="lb-close" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__nav lightbox__prev" id="lb-prev" aria-label="Предыдущее фото">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <img class="lightbox__img" id="lb-img" src="" alt="" />
+    <button class="lightbox__btn lightbox__nav lightbox__next" id="lb-next" aria-label="Следующее фото">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <span class="lightbox__counter" id="lb-counter"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

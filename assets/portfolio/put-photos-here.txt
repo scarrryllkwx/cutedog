@@ -1,0 +1,14 @@
+ПОРТФОЛИО
+
+Текущие фото: p01.jpg … p26.jpg (уже оптимизированы под веб и выведены мозаикой
+в блоке #folio-grid в index.html).
+
+Чтобы ДОБАВИТЬ ещё фото:
+1. Сожми фото под веб (длинная сторона ~1400px, JPEG) и положи сюда как p27.jpg, p28.jpg …
+2. В index.html в блоке #folio-grid добавь по строке на каждое:
+
+   <a class="folio__item" href="assets/portfolio/p27.jpg" target="_blank" rel="noopener">
+     <img src="assets/portfolio/p27.jpg" alt="Работа центра «Милый пёс»" loading="lazy">
+   </a>
+
+Мозаика сама разложит вертикальные и горизонтальные кадры по колонкам.
